@@ -21,7 +21,7 @@ class KevlarAppendOnlyEngine(Engine):
 
     def set(self, key: str, value: str):
         with open(self.filename, "a") as f:
-            f.write(f"{key} | {value}\n")
+            f.write(f"{key}|{value}\n")
 
     def get(self, key) -> str | None:
         with open(self.filename, "r") as f:
